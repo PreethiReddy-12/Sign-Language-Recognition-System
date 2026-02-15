@@ -1,0 +1,4 @@
+venv/
+asl_alphabet_train/
+asl_model.h5
+__pycache__/
